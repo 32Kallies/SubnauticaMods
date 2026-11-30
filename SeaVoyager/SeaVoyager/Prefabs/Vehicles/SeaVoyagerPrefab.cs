@@ -122,6 +122,9 @@ public class SeaVoyagerPrefab
         var changeDepth = prefab.AddComponent<ChangeWaterDepth>();
         changeDepth.worldForces = worldForces;
         changeDepth.newDepth = 1;
+        var constrainer = prefab.AddComponent<ShipRigidbodyConstrainer>();
+        constrainer.rb = rigidbody;
+        constrainer.wf = worldForces;
         // Determines the places the little build bots point their laser beams at.
         var buildBots = prefab.AddComponent<BuildBotBeamPoints>();
         Transform beamPointsParent = Helpers.FindChild(prefab, "BuildBotPoints").transform;
