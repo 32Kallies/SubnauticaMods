@@ -22,7 +22,7 @@ public class ShipRigidbodyConstrainer : MonoBehaviour
     {
         RigidbodyConstraints constraint = RigidbodyConstraints.None;
         
-        if (Mathf.Abs(rb.position.y - wf.waterDepth) < DepthTolerance)
+        if (Mathf.Abs(rb.position.y - (wf.waterDepth - 0.11f)) < DepthTolerance) // 11 cm deeper to ensure it has underwater drag
             constraint |= RigidbodyConstraints.FreezePositionY;
         
         var rotation = transform.eulerAngles;
