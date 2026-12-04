@@ -8,6 +8,7 @@ namespace SeaVoyager.Mono
         public string displayText;
         public bool clickable;
         public bool showTooltip = true;
+        public bool showInteractIcon;
         private bool hovering;
         
         public void Init(string displayText, bool clickable = true)
@@ -36,6 +37,7 @@ namespace SeaVoyager.Mono
             {
                 if (clickable)
                 {
+                    if (showInteractIcon) HandReticle.main.SetIcon(HandReticle.IconType.Interact);
                     HandReticle.main.SetText(HandReticle.TextType.Hand, displayText, true, GameInput.Button.LeftHand);
                 }
                 else

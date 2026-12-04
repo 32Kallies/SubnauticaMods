@@ -24,6 +24,7 @@ namespace SeaVoyager.Mono
                 button.onClick.AddListener(OnToggle);
                 var tooltip = button.gameObject.AddComponent<ShipUITooltip>();
                 tooltip.Init("Open door", true);
+                tooltip.showInteractIcon = true;
                 _tooltips.Add(tooltip);
             }
 
