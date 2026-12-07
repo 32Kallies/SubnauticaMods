@@ -40,7 +40,7 @@ public static class EssentialRobinModelData
                 material.SetTexture("_SpecGlossMap", material.GetTexture("_MainTex"));
             }
 
-            MaterialUtils.ApplySNShaders(renderer.gameObject, 8);
+            MaterialUtils.ApplySNShaders(renderer.gameObject, 4.5f);
         }
 
         var fixes = playerView.AddComponent<RobinPdaFixes>();
