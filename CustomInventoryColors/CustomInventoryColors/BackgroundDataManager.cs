@@ -1,4 +1,4 @@
-﻿namespace ColorfulInventoryBackgrounds;
+﻿namespace CustomInventoryColors;
 
 internal static class BackgroundDataManager
 {

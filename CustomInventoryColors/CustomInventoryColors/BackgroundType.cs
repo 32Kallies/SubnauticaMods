@@ -1,4 +1,4 @@
-﻿namespace ColorfulInventoryBackgrounds;
+﻿namespace CustomInventoryColors;
 
 // alternative to CraftData.BackgroundType that allows custom ones to be defined outside of the enum
 internal struct BackgroundType

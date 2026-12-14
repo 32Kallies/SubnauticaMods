@@ -1,7 +1,7 @@
 ﻿using System.Collections.Generic;
 using Nautilus.Json;
 
-namespace ColorfulInventoryBackgrounds;
+namespace CustomInventoryColors;
 
 internal class SaveOptions : ConfigFile
 {

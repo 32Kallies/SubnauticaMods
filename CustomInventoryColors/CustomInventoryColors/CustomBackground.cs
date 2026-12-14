@@ -1,6 +1,6 @@
 ﻿using UnityEngine;
 
-namespace ColorfulInventoryBackgrounds;
+namespace CustomInventoryColors;
 
 internal class CustomBackground
 {

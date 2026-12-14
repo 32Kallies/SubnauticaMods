@@ -1,7 +1,7 @@
 ﻿using System.Collections.Generic;
 using UnityEngine;
 
-namespace ColorfulInventoryBackgrounds.ColorChoices;
+namespace CustomInventoryColors.ColorChoices;
 
 // this class defines the default color choice for ALL background types!
 internal class DefaultColorChoice : ColorChoice
@@ -21,9 +21,9 @@ internal class DefaultColorChoice : ColorChoice
                 case CraftData.BackgroundType.Blueprint:
                     return "Default (purple)";
                 case CraftData.BackgroundType.PlantWater:
-                    return "Default (blue)";
+                    return "Default (violet)";
                 case CraftData.BackgroundType.PlantWaterSeed:
-                    return "Default (blue)";
+                    return "Default (violet)";
                 case CraftData.BackgroundType.PlantAir:
                     return "Default (green)";
                 case CraftData.BackgroundType.PlantAirSeed:

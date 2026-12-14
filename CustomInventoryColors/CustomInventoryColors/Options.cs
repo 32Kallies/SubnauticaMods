@@ -1,7 +1,7 @@
 ﻿using System.Collections.Generic;
 using Nautilus.Options;
 
-namespace ColorfulInventoryBackgrounds;
+namespace CustomInventoryColors;
 
 public class Options : ModOptions
 {
@@ -52,7 +52,7 @@ public class Options : ModOptions
         string id = backgroundType.GetData().ID;
         string[] choices = ColorChoiceManager.GetColorChoiceNames(backgroundType);
         int index = _savedOptions.GetBackgroundColorChoice(BackgroundDataManager.GetBackgroundData(backgroundType).ID);
-        var option = ModChoiceOption<string>.Create(id, label, choices, index);
+        var option = ModChoiceOption<string>.Create(id, label, choices, index, tooltip: "Changes will not apply while in-game.");
         option.OnChanged += OnChoiceChanged;
         AddItem(option);
     }

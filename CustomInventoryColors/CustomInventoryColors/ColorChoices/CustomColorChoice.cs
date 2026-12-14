@@ -1,6 +1,6 @@
 ﻿using UnityEngine;
 
-namespace ColorfulInventoryBackgrounds.ColorChoices;
+namespace CustomInventoryColors.ColorChoices;
 
 internal class CustomColorChoice : ColorChoice
 {

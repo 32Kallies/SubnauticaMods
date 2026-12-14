@@ -1,8 +1,8 @@
 ﻿using System.Collections.Generic;
-using ColorfulInventoryBackgrounds.ColorChoices;
+using CustomInventoryColors.ColorChoices;
 using UnityEngine;
 
-namespace ColorfulInventoryBackgrounds;
+namespace CustomInventoryColors;
 
 internal static class ColorChoiceManager
 {
@@ -24,12 +24,13 @@ internal static class ColorChoiceManager
     {
         new DefaultColorChoice(),
         new("Red", new Color(255f / 255, 40f / 255, 40f / 255)),
-        new("Orange", new Color(252f / 255, 122f / 255, 40f / 255)),
+        new("Orange", new Color(255f / 255, 110f / 255, 3f / 255)),
         new("Yellow", new Color(252f / 255, 227f / 255, 3f / 255)),
         new("Green", new Color(88f / 255, 232f / 255, 84f / 255)),
         new("Dark Green", new Color(30f / 255, 134f / 255, 40f / 255)),
-        new("Cyan", new Color(0f, 0.83f, 0.99f)),
-        new("Purple", new Color(210f / 255, 86f / 255, 247f / 255)),
+        new("Cyan", new Color(0f, 0.85f, 0.98f)),
+        new("Purple", new Color(140f / 255, 86f / 255, 255f / 255)),
+        new("Pink", new Color(255f / 255, 66f / 255, 207f / 255)),
         new("White", new Color(1, 1, 1)),
         new("Gray", new Color(0.5f, 0.5f, 0.5f)),
     };

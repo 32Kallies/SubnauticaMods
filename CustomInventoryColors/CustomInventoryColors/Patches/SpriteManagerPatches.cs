@@ -1,7 +1,7 @@
 ﻿using HarmonyLib;
 using UnityEngine;
 
-namespace ColorfulInventoryBackgrounds.Patches;
+namespace CustomInventoryColors.Patches;
 
 [HarmonyPatch(typeof(SpriteManager))]
 file static class SpriteManagerPatches

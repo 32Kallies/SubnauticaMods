@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 
-namespace ColorfulInventoryBackgrounds;
+namespace CustomInventoryColors;
 
 internal static class BackgroundTypeManager
 {
@@ -56,6 +56,14 @@ internal static class BackgroundTypeManager
             _customCategorizations.Add(behaviour.Key, Category_Creatures);
         }
 
+        // TODO: automatically determine by TechGroup (later in loading?)
+        /*
+         * Vehicles
+         * Don't override ones set by mods
+         * determine tablets by items in the Equipment tab ending in "tablet"
+         * electronics starting in "Ion"
+         */
+        
         // precursor
         _customCategorizations.Add(TechType.PrecursorKey_Purple, Category_Precursor);
         _customCategorizations.Add(TechType.PrecursorKey_Orange, Category_Precursor);
@@ -124,6 +132,7 @@ internal static class BackgroundTypeManager
 
     private static void AutomaticallyCategorize(TechType techType)
     {
+        // TODO: Automatically determine tools (maybe just group all equipable items together??)
         var foodDrinkTechType = techType;
         if (foodDrinkTechType == TechType.None) return;
         var techTypeName = foodDrinkTechType.ToString();

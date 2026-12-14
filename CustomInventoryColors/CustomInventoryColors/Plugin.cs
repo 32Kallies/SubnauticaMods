@@ -5,7 +5,7 @@ using BepInEx.Logging;
 using HarmonyLib;
 using Nautilus.Handlers;
 
-namespace ColorfulInventoryBackgrounds;
+namespace CustomInventoryColors;
 
 [BepInPlugin(PluginInfo.PLUGIN_GUID, PluginInfo.PLUGIN_NAME, PluginInfo.PLUGIN_VERSION)]
 [BepInDependency("com.snmodding.nautilus", "1.0.0.57")]

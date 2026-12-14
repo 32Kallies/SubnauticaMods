@@ -1,7 +1,7 @@
 ﻿using System.IO;
 using UnityEngine;
 
-namespace ColorfulInventoryBackgrounds;
+namespace CustomInventoryColors;
 
 // data related to an item background, including default textures (if any)
 internal class BackgroundData
