@@ -10,11 +10,16 @@ internal static class BackgroundDataManager
         new(new BackgroundType(CraftData.BackgroundType.PlantAir), "PlantAir"),
         new(new BackgroundType(CraftData.BackgroundType.PlantAirSeed), "PlantAir"),
         new(new BackgroundType(CraftData.BackgroundType.ExosuitArm), "ExosuitArm"),
-        new(new BackgroundType(BackgroundTypeManager.Category_Creatures), "Normal"),
-        new(new BackgroundType(BackgroundTypeManager.Category_Precursor), "Normal"),
-        new(new BackgroundType(BackgroundTypeManager.Category_Tools), "Normal"),
-        new(new BackgroundType(BackgroundTypeManager.Category_Deployables), "Normal"),
-        new(new BackgroundType(BackgroundTypeManager.Category_FoodDrinks), "Normal"),
+        new(new BackgroundType(BackgroundTypeAssociations.Category_Creatures), "Normal"),
+        new(new BackgroundType(BackgroundTypeAssociations.Category_Precursor), "Normal"),
+        new(new BackgroundType(BackgroundTypeAssociations.Category_Tools), "Normal"),
+        new(new BackgroundType(BackgroundTypeAssociations.Category_Equipment), "Normal"),
+        new(new BackgroundType(BackgroundTypeAssociations.Category_UpgradeModules), "Normal"),
+        new(new BackgroundType(BackgroundTypeAssociations.Category_Vehicles), "Normal"),
+        new(new BackgroundType(BackgroundTypeAssociations.Category_Buildable), "Normal"),
+        new(new BackgroundType(BackgroundTypeAssociations.Category_Deployables), "Normal"),
+        new(new BackgroundType(BackgroundTypeAssociations.Category_Food), "Normal"),
+        new(new BackgroundType(BackgroundTypeAssociations.Category_Drinks), "Normal"),
     };
 
     public static BackgroundData GetDefaultBackgroundData()

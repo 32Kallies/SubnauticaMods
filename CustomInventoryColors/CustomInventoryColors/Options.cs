@@ -38,11 +38,16 @@ public class Options : ModOptions
         AddBackgroundColorOption(new BackgroundType(CraftData.BackgroundType.PlantWaterSeed), "Water Seeds Color");
         AddBackgroundColorOption(new BackgroundType(CraftData.BackgroundType.PlantAir), "Air Flora Color");
         AddBackgroundColorOption(new BackgroundType(CraftData.BackgroundType.PlantAirSeed), "Air Seeds Color");
-        AddBackgroundColorOption(new BackgroundType(BackgroundTypeManager.Category_Creatures), "Creatures Color");
-        AddBackgroundColorOption(new BackgroundType(BackgroundTypeManager.Category_Precursor), "Precursor Items Color");
-        AddBackgroundColorOption(new BackgroundType(BackgroundTypeManager.Category_Tools), "Tools Color");
-        AddBackgroundColorOption(new BackgroundType(BackgroundTypeManager.Category_Deployables), "Deployables Colors");
-        AddBackgroundColorOption(new BackgroundType(BackgroundTypeManager.Category_FoodDrinks), "Food & Drink Colors");
+        AddBackgroundColorOption(new BackgroundType(BackgroundTypeAssociations.Category_Creatures), "Creatures Color");
+        AddBackgroundColorOption(new BackgroundType(BackgroundTypeAssociations.Category_Precursor), "Precursor Items Color");
+        AddBackgroundColorOption(new BackgroundType(BackgroundTypeAssociations.Category_Tools), "Tools Color");
+        AddBackgroundColorOption(new BackgroundType(BackgroundTypeAssociations.Category_Equipment), "Equipment Color");
+        AddBackgroundColorOption(new BackgroundType(BackgroundTypeAssociations.Category_Vehicles), "Vehicle Colors");
+        AddBackgroundColorOption(new BackgroundType(BackgroundTypeAssociations.Category_UpgradeModules), "Upgrade Colors");
+        AddBackgroundColorOption(new BackgroundType(BackgroundTypeAssociations.Category_Buildable), "Constructable Colors");
+        AddBackgroundColorOption(new BackgroundType(BackgroundTypeAssociations.Category_Deployables), "Deployables Colors");
+        AddBackgroundColorOption(new BackgroundType(BackgroundTypeAssociations.Category_Food), "Food Colors");
+        AddBackgroundColorOption(new BackgroundType(BackgroundTypeAssociations.Category_Drinks), "Drink Colors");
         
         // AddBackgroundColorOption(CraftData.BackgroundType.Blueprint, "Blueprint Color (Unused)");
     }
@@ -52,7 +57,7 @@ public class Options : ModOptions
         string id = backgroundType.GetData().ID;
         string[] choices = ColorChoiceManager.GetColorChoiceNames(backgroundType);
         int index = _savedOptions.GetBackgroundColorChoice(BackgroundDataManager.GetBackgroundData(backgroundType).ID);
-        var option = ModChoiceOption<string>.Create(id, label, choices, index, tooltip: "Changes will not apply while in-game.");
+        var option = ModChoiceOption<string>.Create(id, label, choices, index, tooltip: "Only applies to newly picked up items while in-game.");
         option.OnChanged += OnChoiceChanged;
         AddItem(option);
     }

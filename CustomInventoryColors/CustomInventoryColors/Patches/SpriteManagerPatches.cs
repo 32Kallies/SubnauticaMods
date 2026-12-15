@@ -12,7 +12,7 @@ file static class SpriteManagerPatches
     [HarmonyPrefix]
     private static bool SetBackgroundSpritePostfix(TechType techType, ref Sprite __result)
     {
-        var actualBackgroundType = BackgroundTypeManager.GetBackgroundType(techType);
+        var actualBackgroundType = BackgroundTypeAssociations.GetBackgroundType(techType);
         var backgroundData = actualBackgroundType.GetData();
         if (backgroundData == null)
         {

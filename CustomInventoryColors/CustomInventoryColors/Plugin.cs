@@ -28,6 +28,8 @@ internal class Plugin : BaseUnityPlugin
         ModConfig = new Options();
         OptionsPanelHandler.RegisterModOptions(ModConfig);
         Harmony.CreateAndPatchAll(Assembly, $"{PluginInfo.PLUGIN_GUID}");
+        WaitScreenHandler.RegisterLateLoadTask(PluginInfo.PLUGIN_NAME,
+            _ => BackgroundTypeAssociations.RefreshAllBackgroundTypes());
         
         Logger.LogInfo($"Plugin {PluginInfo.PLUGIN_GUID} is loaded!");
     }
