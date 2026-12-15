@@ -18,11 +18,11 @@ internal class BackgroundData
         {
             if (BackgroundType.UseEnum)
             {
-                return BackgroundType.enumValue + "Color";
+                return BackgroundType.EnumValue + "Color";
             }
             else
             {
-                return BackgroundType.stringValue + "Color";
+                return BackgroundType.StringValue + "Color";
             }
         }
     }

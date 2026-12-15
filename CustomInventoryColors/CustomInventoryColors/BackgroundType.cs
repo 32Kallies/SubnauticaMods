@@ -1,12 +1,12 @@
 ﻿namespace CustomInventoryColors;
 
-// alternative to CraftData.BackgroundType that allows custom ones to be defined outside of the enum
+// alternative to CraftData.BackgroundType that allows custom ones to be defined outside the enum
 internal struct BackgroundType
 {
-    public CraftData.BackgroundType enumValue;
-    public string stringValue;
+    public readonly CraftData.BackgroundType EnumValue;
+    public readonly string StringValue;
 
-    public Mode Type { get; private set; }
+    public Mode Type { get; }
 
     public enum Mode
     {
@@ -16,27 +16,27 @@ internal struct BackgroundType
 
     public BackgroundType(string stringValue)
     {
-        this.stringValue = stringValue;
+        StringValue = stringValue;
 
-        enumValue = CraftData.BackgroundType.Normal;
+        EnumValue = CraftData.BackgroundType.Normal;
 
         Type = Mode.String;
     }
 
     public BackgroundType(CraftData.BackgroundType enumValue)
     {
-        stringValue = null;
+        StringValue = null;
 
-        this.enumValue = enumValue;
+        EnumValue = enumValue;
 
         Type = Mode.Enum;
     }
 
-    public bool UseEnum { get { return Type == Mode.Enum; } }
+    public bool UseEnum => Type == Mode.Enum;
 
-    public bool UseString { get { return Type == Mode.String; } }
+    public bool UseString => Type == Mode.String;
 
-    public bool VanillaBackground { get { return UseEnum && (int)enumValue <= 6; } }
+    public bool VanillaBackground => UseEnum && (int)EnumValue <= 6;
 
     public BackgroundData GetData()
     {
@@ -47,15 +47,14 @@ internal struct BackgroundType
     {
         if (Type == Mode.String && other.Type == Mode.String)
         {
-            return stringValue.Equals(other.stringValue);
+            return StringValue.Equals(other.StringValue);
         }
-        else if (Type == Mode.Enum && other.Type == Mode.Enum)
+
+        if (Type == Mode.Enum && other.Type == Mode.Enum)
         {
-            return enumValue == other.enumValue;
+            return EnumValue == other.EnumValue;
         }
-        else
-        {
-            return false;
-        }
+        
+        return false;
     }
 }

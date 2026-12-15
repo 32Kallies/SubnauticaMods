@@ -7,7 +7,7 @@ internal static class CustomColorChoiceManager
 {
     public static IReadOnlyList<CustomBackground> LoadedBackgrounds => _loadedBackgrounds;
     private static CustomBackground[] _loadedBackgrounds;
-    private static readonly string[] ValidFileExtensions = new string[] { ".png" };
+    private static readonly string[] ValidFileExtensions = { ".png" };
     private static readonly bool IncludeFileExtension = true;
 
     private static string GetCustomFolderPath()

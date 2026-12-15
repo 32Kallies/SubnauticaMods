@@ -14,7 +14,7 @@ internal class DefaultColorChoice : ColorChoice
     {
         if (backgroundType.UseEnum)
         {
-            switch (backgroundType.enumValue)
+            switch (backgroundType.EnumValue)
             {
                 case CraftData.BackgroundType.Normal:
                     return "Default (blue)";
@@ -35,7 +35,7 @@ internal class DefaultColorChoice : ColorChoice
             }
         }
 
-        switch (backgroundType.stringValue)
+        switch (backgroundType.StringValue)
         {
             default:
                 return GetColoredNameString(new BackgroundType(CraftData.BackgroundType.Normal));
@@ -73,7 +73,7 @@ internal class DefaultColorChoice : ColorChoice
     {
         if (backgroundType.VanillaBackground)
         {
-            var vanillaBackgroundType = backgroundType.enumValue;
+            var vanillaBackgroundType = backgroundType.EnumValue;
             if (!BackgroundSpriteCached(vanillaBackgroundType))
             {
                 CacheBackgroundSprite(vanillaBackgroundType, BackgroundDataManager.GetBackgroundData(backgroundType).DefaultSprite);
