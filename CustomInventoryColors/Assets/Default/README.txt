@@ -1,0 +1,1 @@
+These are used for the vanilla item backgrounds, and I do not recommend changing them. It is technically possible to replace them. However, I have not tested this, and instead would recommend copying them into the Custom folder and modifying the copied versions.

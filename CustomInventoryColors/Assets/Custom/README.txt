@@ -1,0 +1,3 @@
+You can put your own image files in this folder and they will appear in the in-game mod options menu. Those images will be automatically converted to a circle (unless the square image toggle is enabled). The bottom of the image is the center of the circle while the top of the image is the outer edge of the circle. The very top pixel should be transparent, and the pixel below it can be an outline. The color of the pixel that is TWO pixels below the TOP pixel will be used in the mod options.
+
+You can remove the built-in files here if you want, but why?
