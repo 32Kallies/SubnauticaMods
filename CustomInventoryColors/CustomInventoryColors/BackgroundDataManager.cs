@@ -17,7 +17,7 @@ internal static class BackgroundDataManager
         new(new BackgroundType(BackgroundTypeAssociations.Category_UpgradeModules), "Normal"),
         new(new BackgroundType(BackgroundTypeAssociations.Category_Vehicles), "Normal"),
         new(new BackgroundType(BackgroundTypeAssociations.Category_Buildable), "Normal"),
-        new(new BackgroundType(BackgroundTypeAssociations.Category_Deployables), "Normal"),
+        new(new BackgroundType(BackgroundTypeAssociations.Category_Machines), "Normal"),
         new(new BackgroundType(BackgroundTypeAssociations.Category_Food), "Normal"),
         new(new BackgroundType(BackgroundTypeAssociations.Category_Drinks), "Normal"),
     };

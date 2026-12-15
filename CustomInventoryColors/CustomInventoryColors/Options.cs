@@ -42,12 +42,12 @@ public class Options : ModOptions
         AddBackgroundColorOption(new BackgroundType(BackgroundTypeAssociations.Category_Precursor), "Precursor Items Color");
         AddBackgroundColorOption(new BackgroundType(BackgroundTypeAssociations.Category_Tools), "Tools Color");
         AddBackgroundColorOption(new BackgroundType(BackgroundTypeAssociations.Category_Equipment), "Equipment Color");
-        AddBackgroundColorOption(new BackgroundType(BackgroundTypeAssociations.Category_Vehicles), "Vehicle Colors");
-        AddBackgroundColorOption(new BackgroundType(BackgroundTypeAssociations.Category_UpgradeModules), "Upgrade Colors");
-        AddBackgroundColorOption(new BackgroundType(BackgroundTypeAssociations.Category_Buildable), "Constructable Colors");
-        AddBackgroundColorOption(new BackgroundType(BackgroundTypeAssociations.Category_Deployables), "Deployables Colors");
-        AddBackgroundColorOption(new BackgroundType(BackgroundTypeAssociations.Category_Food), "Food Colors");
-        AddBackgroundColorOption(new BackgroundType(BackgroundTypeAssociations.Category_Drinks), "Drink Colors");
+        AddBackgroundColorOption(new BackgroundType(BackgroundTypeAssociations.Category_Vehicles), "Vehicle Color");
+        AddBackgroundColorOption(new BackgroundType(BackgroundTypeAssociations.Category_UpgradeModules), "Upgrade Color");
+        AddBackgroundColorOption(new BackgroundType(BackgroundTypeAssociations.Category_Buildable), "Constructable Color");
+        AddBackgroundColorOption(new BackgroundType(BackgroundTypeAssociations.Category_Machines), "Machine Color");
+        AddBackgroundColorOption(new BackgroundType(BackgroundTypeAssociations.Category_Food), "Food Color");
+        AddBackgroundColorOption(new BackgroundType(BackgroundTypeAssociations.Category_Drinks), "Drink Color");
         
         // AddBackgroundColorOption(CraftData.BackgroundType.Blueprint, "Blueprint Color (Unused)");
     }
