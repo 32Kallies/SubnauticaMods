@@ -657,18 +657,6 @@ public static partial class CreatureSpawns
             {
                 new()
                 {
-                    biome = BiomeType.GrandReef_OpenShallow_CreatureOnly,
-                    count = 1,
-                    probability = 0.01f
-                },
-                new()
-                {
-                    biome = BiomeType.GrandReef_OpenDeep_CreatureOnly,
-                    count = 1,
-                    probability = 0.01f
-                },
-                new()
-                {
                     biome = BiomeType.KooshZone_OpenShallow_CreatureOnly,
                     count = 1,
                     probability = 0.05f
@@ -688,6 +676,23 @@ public static partial class CreatureSpawns
                 new()
                 {
                     biome = BiomeType.Dunes_OpenDeep_CreatureOnly,
+                    count = 1,
+                    probability = 0.01f
+                }
+            });
+        
+        RegisterFishSpawns(CreaturePrefabManager.GlacialThalassacean,
+            new List<LootDistributionData.BiomeData>
+            {
+                new()
+                {
+                    biome = BiomeType.GrandReef_OpenShallow_CreatureOnly,
+                    count = 1,
+                    probability = 0.01f
+                },
+                new()
+                {
+                    biome = BiomeType.GrandReef_OpenDeep_CreatureOnly,
                     count = 1,
                     probability = 0.01f
                 }
@@ -944,19 +949,24 @@ public static partial class CreatureSpawns
             {
                 new()
                 {
-                    biome = BiomeType.GrandReef_CaveFloor,
-                    count = 1,
-                    probability = 2f
-                },
-                new()
-                {
                     biome = BiomeType.KooshZone_CaveFloor,
                     count = 1,
-                    probability = 2f
+                    probability = 0.5f
                 },
                 new()
                 {
                     biome = BiomeType.Dunes_CaveFloor,
+                    count = 1,
+                    probability = 0.5f
+                }
+            });
+        
+        RegisterEggSpawns(CreaturePrefabManager.GlacialThalassaceanEgg,
+            new List<LootDistributionData.BiomeData>
+            {
+                new()
+                {
+                    biome = BiomeType.GrandReef_CaveFloor,
                     count = 1,
                     probability = 2f
                 }
