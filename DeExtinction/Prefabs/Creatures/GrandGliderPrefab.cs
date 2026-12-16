@@ -33,7 +33,8 @@ public class GrandGliderPrefab : CreatureAsset
             AnimateByVelocityData = new AnimateByVelocityData(8f),
             SwimInSchoolData = new SwimInSchoolData(0.8f, 3f, 2f, 1f, 1f, 0f),
             FleeWhenScaredData = new FleeWhenScaredData(0.4f, 6f),
-            ScareableData = new ScareableData(maxRangeScalar: 5)
+            ScareableData = new ScareableData(maxRangeScalar: 5),
+            BehaviourLODData = new BehaviourLODData(30, 80, 200)
         };
         template.SetWaterParkCreatureData(new WaterParkCreatureDataStruct(0.025f, 0.15f, 0.5f, 1f, true, true, EggInfo.ClassID));
         

@@ -42,7 +42,7 @@ public class TwisteelPrefab : CreatureAsset
             StayAtLeashData = new StayAtLeashData(0.2f, _juvenile ? 4f : 6f, _juvenile ? 15 : 30),
             LocomotionData = new LocomotionData(10f, 0.3f),
             EyeFOV = -0.7f,
-            BehaviourLODData = new BehaviourLODData(20, 100, 150),
+            BehaviourLODData = new BehaviourLODData(30, 120, 200),
             SizeDistribution = new AnimationCurve(new Keyframe(0, 0.5f), new Keyframe(0, 0.5f)),
             RespawnData = new RespawnData(false),
             TraitsData = new CreatureTraitsData(0.025f, 0.05f, 0.25f),
