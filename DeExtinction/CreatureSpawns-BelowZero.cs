@@ -363,7 +363,7 @@ public static partial class CreatureSpawns
                 {
                     biome = BiomeType.FabricatorCavern_Open,
                     count = 5,
-                    probability = 0.15f
+                    probability = 0.05f
                 },
                 new()
                 {
@@ -403,12 +403,6 @@ public static partial class CreatureSpawns
                 new()
                 {
                     biome = BiomeType.LilyPads_Island_Open,
-                    count = 1,
-                    probability = 0.02f
-                },
-                new()
-                {
-                    biome = BiomeType.PurpleVents_Deep_Open,
                     count = 1,
                     probability = 0.02f
                 }
@@ -540,12 +534,6 @@ public static partial class CreatureSpawns
                     biome = BiomeType.TreeSpires_OpenDeep,
                     count = 1,
                     probability = 0.01f
-                },
-                new()
-                {
-                    biome = BiomeType.CrystalCave_Open,
-                    count = 1,
-                    probability = 0.05f
                 }
             });
         
@@ -568,13 +556,19 @@ public static partial class CreatureSpawns
                 {
                     biome = BiomeType.WestArctic_Open,
                     count = 1,
-                    probability = 0.01f
+                    probability = 0.02f
                 },
                 new()
                 {
                     biome = BiomeType.EastArctic_DeepOpen,
                     count = 1,
                     probability = 0.05f
+                },
+                new()
+                {
+                    biome = BiomeType.EastArctic_Open,
+                    count = 1,
+                    probability = 0.01f
                 }
             });
 
