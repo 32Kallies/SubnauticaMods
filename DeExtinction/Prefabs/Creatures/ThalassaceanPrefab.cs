@@ -82,6 +82,12 @@ public class ThalassaceanPrefab : CreatureAsset
 
     protected override void ApplyMaterials(GameObject prefab)
     {
-        MaterialUtils.ApplySNShaders(prefab, _isSnowVariant ? 6f : 7f, _isSnowVariant ? 0.4f  : 3, 3, new FresnelModifier(_isSnowVariant ? 0.2f : 0f));
+        #if SUBNAUTICA
+        MaterialUtils.ApplySNShaders(prefab, _isSnowVariant ? 6f : 7f, _isSnowVariant ? 2f : 3,
+            3, new FresnelModifier(_isSnowVariant ? 0.21f : 0f));
+        #elif BELOWZERO
+        MaterialUtils.ApplySNShaders(prefab, _isSnowVariant ? 5.5f : 7f, _isSnowVariant ? 0.4f : 3,
+            3, new FresnelModifier(_isSnowVariant ? 0.2f : 0f));
+        #endif
     }
 }
