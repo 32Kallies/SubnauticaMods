@@ -110,7 +110,14 @@
     "JasperThalassaceanEgg": "Jasper thalassacean egg",
     "Tooltip_JasperThalassaceanEgg": "Jasper thalassaceans hatch from these.",
     "Ency_JasperThalassacean": "Jasper Thalassacean",
-    "EncyDesc_JasperThalassacean": "A large, docile filter feeder, nearly reaching leviathan class sizes. Creature inhabits an expansive cave system.\n\n1. Diet:\nFeeds on small planktonic organisms within the water column. Digestive system analysis shows the presence of brine matching in composition of that found in the surrounding cave system. The Jasper Thalassacean likely swallows this substance to aid in the digestion of more resilient plankton.\n\n2. Coloration:\nCreature has evolved a green and grey coloration, seemingly to help camouflage with surrounding flora and cavern walls.\n\nAssessment: Filter feeding organism commonly predated by other large creatures",
+    "EncyDesc_JasperThalassacean": "A large, docile filter feeder, nearly reaching leviathan class sizes. Most specimens appear to inhabit an expansive cave system.\n\n1. Diet:\nFeeds on small planktonic organisms within the water column. Digestive system analysis shows the presence of brine matching in composition of that found in the surrounding cave system. The Jasper Thalassacean likely swallows this substance to aid in the digestion of more resilient plankton.\n\n2. Coloration:\nCreature has evolved a green and grey coloration, seemingly to help camouflage with surrounding flora and cavern walls.\n\nAssessment: Filter feeding organism commonly predated by other large creatures",
+
+    "SnowThalassacean": "Glacial thalassacean",
+    "Tooltip_SnowThalassacean": "Large filter feeder, raised in containment.",
+    "SnowThalassaceanEgg": "Glacial thalassacean egg",
+    "Tooltip_SnowThalassaceanEgg": "Glacial thalassaceans hatch from these.",
+    "Ency_SnowThalassacean": "Glacial Thalassacean",
+    "EncyDesc_SnowThalassacean": "A large, docile filter feeder, nearly reaching leviathan class sizes. Most specimens can be observed swimming aimlessly through cold, open ocean.\n\n1. Diet:\nFeeds on small planktonic organisms within the water column. Its simple biological structure, which is devoid of complex structures, allows specimens to only expend enough energy needed to feed and reproduce.\n\n2. Coloration:\nThis creature has adapted an unusual pattern that appears opposite of typical marine countershading. The upper half of its body reflects significantly more light than the lower half. This is possibly an evolutionary remnant of camouflage from a habitat where this coloration would have protected it.\n\n3. Habitat:\nThe Glacial Thalassacean is relatively rare for a non-leviathan class lifeform. However, despite having limited habitation range on 4546B, the diversity of the microbiome within its mouth suggests each individual specimen could have migrated an incredible distance over the span of its life.\n\nAssessment: Migratory filter feeder commonly predated by other large creatures",
 
     "GrandGlider": "Grand glider",
     "Tooltip_GrandGlider": "Medium sized prey animal, raised in containment.",
@@ -159,7 +166,5 @@
     "Ency_Pyrambassis": "Pyrambassis",
     "EncyDesc_Pyrambassis": "A large invertebrate filter feeder with a transparent body. Mostly found deep underwater and in caves where light levels are low, although its simple yet resilient structure can thrive in nearly all environments\n\n1. Bioluminescent Parapodia:\nHundreds of paddle-like fins line the body of the Pyrambassis, allowing it to move through the water with ease. The bioluminescent wiring that lines the outside of these fins likely helps in disorienting potential predators.\n\n2. Bilateral Antennae:\nTwo long antennae situated on either side of the creature’s head appear to serve a role in chemoreception, allowing the Pyrambassis to locate areas with high concentration of plankton, bacteria, and other edible microorganisms.\n\n3. Acidic Secretions:\nThe Pyrambassis is capable of secreting a highly toxic substance into the water whenever it feels threatened. This behavior is purely defensive, but deadly if you’re not careful.\n\nAssessment: Strikingly beautiful, but don’t get too close",
     "PyrambassisEgg": "Pyrambassis egg",
-    "Tooltip_PyrambassisEgg": "Pyrambassis hatch from these.",
-    
-    "SnowThalassacean": "???"
+    "Tooltip_PyrambassisEgg": "Pyrambassis hatch from these."
 }
