@@ -3,6 +3,7 @@ using BepInEx;
 using BepInEx.Logging;
 using HarmonyLib;
 using KallieʼsPropPack.PrefabLoading;
+using KallieʼsPropPack.Prefabs;
 using KallieʼsPropPack.Prefabs.Corpses;
 using KallieʼsPropPack.Prefabs.Grasses;
 using KallieʼsPropPack.Prefabs.Ice;
@@ -422,5 +423,10 @@ public class Plugin : BaseUnityPlugin
         
         prefabLoader.LoadPrefabs(JsonConvert.DeserializeObject<LoadedPrefabRegistrationData>(
             Bundle.LoadAsset<TextAsset>("WiringKitPrefabs").text));
+        
+        // Register lights
+        
+        new LightPrefab("EarthenCoralPointLight", "KallieʼsPropPack/Lights",
+            new Color(1, 0.655f, 0.655f), 4, 0.2f).Register();
     }
 }
