@@ -28,17 +28,15 @@ public class TwisteelPrefab : CreatureAsset
 
     protected override CreatureTemplate CreateTemplate()
     {
-        var template = new CreatureTemplate(_prefabModel,
-            BehaviourType.Shark, EcoTargetType.Shark, 250)
+        var template = new CreatureTemplate(
+            () => Plugin.AssetBundle.LoadAsset<GameObject>("Twisteel_Prefab"),
+            BehaviourType.Shark, EcoTargetType.Shark, 250, LargeWorldEntity.CellLevel.Medium, 300, 630)
         {
-            CellLevel = LargeWorldEntity.CellLevel.Medium,
             SwimRandomData = new SwimRandomData(0.1f, _juvenile ? 4f : 6f, new Vector3(20, 4, 20), 5f, 0.8f),
             AggressiveToPilotingVehicleData = new AggressiveToPilotingVehicleData(25, 0.1f),
             AttackLastTargetData = new AttackLastTargetData(0.5f, _juvenile ? 13f : 15f, 0.6f, 9f),
             AnimateByVelocityData = new AnimateByVelocityData(_juvenile ? 11 : 13),
             AvoidObstaclesData = new AvoidObstaclesData(0.4f, _juvenile ? 4f : 6f, true, 9f, 10f),
-            BioReactorCharge = 630,
-            Mass = 300,
             StayAtLeashData = new StayAtLeashData(0.2f, _juvenile ? 4f : 6f, _juvenile ? 15 : 30),
             LocomotionData = new LocomotionData(10f, 0.3f),
             EyeFOV = -0.7f,

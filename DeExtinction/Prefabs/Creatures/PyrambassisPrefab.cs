@@ -23,14 +23,13 @@ public class PyrambassisPrefab : CreatureAsset
 
     protected override CreatureTemplate CreateTemplate()
     {
-        var template = new CreatureTemplate(() => Plugin.AssetBundle.LoadAsset<GameObject>("Pyrambassis_Prefab"), BehaviourType.MediumFish, EcoTargetType.MediumFish, 400f)
+        var template = new CreatureTemplate(
+            () => Plugin.AssetBundle.LoadAsset<GameObject>("Pyrambassis_Prefab"),
+            BehaviourType.MediumFish, EcoTargetType.MediumFish, 400f, LargeWorldEntity.CellLevel.Medium, 160, 600)
         {
             SwimRandomData = new SwimRandomData(0.2f, 4f, new Vector3(30, 5, 30)),
             StayAtLeashData = new StayAtLeashData(0.3f, 4f, 30),
             AvoidObstaclesData = new AvoidObstaclesData(0.6f, 4f, false, 7f, 8f),
-            Mass = 160,
-            CellLevel = LargeWorldEntity.CellLevel.Medium,
-            BioReactorCharge = 600,
             SizeDistribution = new AnimationCurve(new Keyframe(0, 0.9f), new Keyframe(1, 1.0f)),
             LocomotionData = new LocomotionData(10, 0.3f, 2f, 0.8f),
             FleeOnDamageData = new FleeOnDamageData(0.8f, 8f),

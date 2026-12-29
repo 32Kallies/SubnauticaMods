@@ -1,4 +1,5 @@
-﻿using DeExtinction.Mono;
+﻿using System;
+using DeExtinction.Mono;
 using ECCLibrary;
 using ECCLibrary.Data;
 using Nautilus.Assets;
@@ -9,9 +10,9 @@ namespace DeExtinction.Prefabs.Creatures;
 
 internal class FiltorbPrefab : CreatureAsset
 {
-    private readonly GameObject _prefabModel;
+    private readonly Func<GameObject> _prefabModel;
 
-    public FiltorbPrefab(PrefabInfo prefabInfo, GameObject prefabModel) : base(prefabInfo)
+    public FiltorbPrefab(PrefabInfo prefabInfo, Func<GameObject> prefabModel) : base(prefabInfo)
     {
         CreatureDataUtils.AddCreaturePDAEncyclopediaEntry(this, CommonDatabankPaths.SmallHerbivores, null, null, 3,
             Plugin.AssetBundle.LoadAsset<Texture2D>($"{prefabInfo.ClassID}_Ency"),
@@ -21,13 +22,11 @@ internal class FiltorbPrefab : CreatureAsset
 
     protected override CreatureTemplate CreateTemplate()
     {
-        var template = new CreatureTemplate(_prefabModel, BehaviourType.SmallFish, EcoTargetType.SmallFish, 130f)
+        var template = new CreatureTemplate(_prefabModel, BehaviourType.SmallFish, EcoTargetType.SmallFish,
+            130f, LargeWorldEntity.CellLevel.Near, 5, 300)
         {
             SwimRandomData = null,
-            Mass = 5f,
-            CellLevel = LargeWorldEntity.CellLevel.Near,
             PickupableFishData = new PickupableFishData(TechType.Peeper, "WorldModel", "ViewModel"),
-            BioReactorCharge = 300f,
             EdibleData = new EdibleData(2, 0, false),
             SizeDistribution = new AnimationCurve(new []{new Keyframe(0, 0.8f), new Keyframe(1, 1)})
         };

@@ -49,12 +49,12 @@ internal static class CreaturePrefabManager
     {
         Filtorb = new FiltorbPrefab(PrefabInfo.WithTechType("Filtorb")
             .WithIcon(LoadIcon("Filtorb_Item")),
-            Plugin.AssetBundle.LoadAsset<GameObject>("Filtorb_Prefab"));
+            () => Plugin.AssetBundle.LoadAsset<GameObject>("Filtorb_Prefab"));
         Filtorb.Register();
         
         FloralFiltorb = new FiltorbPrefab(PrefabInfo.WithTechType("FloralFiltorb")
                 .WithIcon(LoadIcon("FloralFiltorb_Item")),
-            Plugin.AssetBundle.LoadAsset<GameObject>("FloralFiltorb_Prefab"));
+            () => Plugin.AssetBundle.LoadAsset<GameObject>("FloralFiltorb_Prefab"));
         FloralFiltorb.Register();
         
         Axetail = new AxetailPrefab(PrefabInfo.WithTechType("Axetail")

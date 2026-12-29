@@ -17,13 +17,12 @@ public class RibbonRayPrefab : CreatureAsset
 
     protected override CreatureTemplate CreateTemplate()
     {
-        var template = new CreatureTemplate(() => Plugin.AssetBundle.LoadAsset<GameObject>("RibbonRay_Prefab"), BehaviourType.MediumFish, EcoTargetType.MediumFish, 40f)
+        var template = new CreatureTemplate(
+            () => Plugin.AssetBundle.LoadAsset<GameObject>("RibbonRay_Prefab"),
+            BehaviourType.MediumFish, EcoTargetType.MediumFish, 40f, LargeWorldEntity.CellLevel.Near, 4, 400)
         {
             SwimRandomData = new SwimRandomData(0.2f, 2, new Vector3(15, 3, 15), 3),
             AvoidObstaclesData = new AvoidObstaclesData(0.6f, 2, false, 5f, 6f),
-            Mass = 4f,
-            CellLevel = LargeWorldEntity.CellLevel.Near,
-            BioReactorCharge = 400f,
             SizeDistribution = new AnimationCurve(new Keyframe(0, 0.8f), new Keyframe(1, 1)),
             LocomotionData = new LocomotionData(10, 0.4f, 3, 0.1f),
             AnimateByVelocityData = new AnimateByVelocityData(4f, animationMaxTilt: 20, dampTime: 0.2f),

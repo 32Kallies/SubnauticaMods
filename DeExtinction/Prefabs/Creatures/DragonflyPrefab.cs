@@ -24,13 +24,12 @@ public class DragonflyPrefab : CreatureAsset
 
     protected override CreatureTemplate CreateTemplate()
     {
-        var template = new CreatureTemplate(() => Plugin.AssetBundle.LoadAsset<GameObject>("Dragonfly_Prefab"), BehaviourType.MediumFish, EcoTargetType.None, 300)
+        var template = new CreatureTemplate(
+            () => Plugin.AssetBundle.LoadAsset<GameObject>("Dragonfly_Prefab"),
+            BehaviourType.MediumFish, EcoTargetType.None, 300, LargeWorldEntity.CellLevel.VeryFar, 87, 600)
         {
             SwimRandomData = new SwimRandomData(0.2f, FlyVelocity, new Vector3(16,1, 16), 5, 0.5f),
             AvoidObstaclesData = new AvoidObstaclesData(0.45f, FlyVelocity, true, 5f, 6f),
-            Mass = 87f,
-            CellLevel = LargeWorldEntity.CellLevel.VeryFar,
-            BioReactorCharge = 600f,
             SizeDistribution = new AnimationCurve(new Keyframe(0, 0.9f), new Keyframe(1, 1)),
             LocomotionData = new LocomotionData(1, 0.18f, 3, 0f, false, true),
             StayAtLeashData = new StayAtLeashData(0.5f, FlyVelocity, 35f),

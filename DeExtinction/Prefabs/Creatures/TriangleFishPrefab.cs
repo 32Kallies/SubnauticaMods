@@ -18,13 +18,12 @@ public class TriangleFishPrefab : CreatureAsset
 
     protected override CreatureTemplate CreateTemplate()
     {
-        var template = new CreatureTemplate(() => Plugin.AssetBundle.LoadAsset<GameObject>("Trianglefish_Prefab"), BehaviourType.SmallFish, EcoTargetType.SmallFish, 30f)
+        var template = new CreatureTemplate(
+            () => Plugin.AssetBundle.LoadAsset<GameObject>("Trianglefish_Prefab"),
+            BehaviourType.SmallFish, EcoTargetType.SmallFish, 30f, LargeWorldEntity.CellLevel.Near, 4, 300)
         {
             SwimRandomData = new SwimRandomData(0.2f, 4f, new Vector3(7,1, 7), 1f),
             AvoidObstaclesData = new AvoidObstaclesData(0.6f, 4f, false, 4f, 5f),
-            Mass = 4f,
-            CellLevel = LargeWorldEntity.CellLevel.Near,
-            BioReactorCharge = 300f,
             EdibleData = new EdibleData(7, -5, false),
             SizeDistribution = new AnimationCurve(new Keyframe(0, 0.8f), new Keyframe(1, 1)),
             LocomotionData = new LocomotionData(10, 2, 3, 0.3f),

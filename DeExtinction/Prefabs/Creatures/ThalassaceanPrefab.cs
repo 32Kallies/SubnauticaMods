@@ -31,13 +31,11 @@ public class ThalassaceanPrefab : CreatureAsset
 
     protected override CreatureTemplate CreateTemplate()
     {
-        var template = new CreatureTemplate(_prefabModel, BehaviourType.Whale, EcoTargetType.Whale, 600)
+        var template = new CreatureTemplate(_prefabModel, BehaviourType.Whale, EcoTargetType.Whale, 600,
+            LargeWorldEntity.CellLevel.Medium, 150, 1600)
         {
             SwimRandomData = new SwimRandomData(0.2f, 1.2f, new Vector3(30, 0, 30), 5f, 1f),
             AvoidObstaclesData = new AvoidObstaclesData(0.7f, 1.3f, false, 8f, 11f),
-            Mass = 150,
-            CellLevel = LargeWorldEntity.CellLevel.Medium,
-            BioReactorCharge = 1600,
             SizeDistribution = new AnimationCurve(new Keyframe(0, 0.6f), new Keyframe(1, 1)),
             LocomotionData = new LocomotionData(12f, 0.15f, 3),
             AnimateByVelocityData = new AnimateByVelocityData(6f),

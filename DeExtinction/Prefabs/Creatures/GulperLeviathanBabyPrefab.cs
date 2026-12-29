@@ -25,14 +25,12 @@ internal class GulperLeviathanBabyPrefab : CreatureAsset
     protected override CreatureTemplate CreateTemplate()
     {
         var template = new CreatureTemplate(() => Plugin.AssetBundle.LoadAsset<GameObject>("GulperBaby_Prefab"),
-            BehaviourType.Leviathan, EcoTargetType.Shark, 5000)
+            BehaviourType.Leviathan, EcoTargetType.Shark, 5000, LargeWorldEntity.CellLevel.Medium, 300, 800)
         {
             SwimRandomData = new SwimRandomData(0.1f, 6f, new Vector3(20, 7, 20), 1.5f, 0.5f, true),
             AvoidObstaclesData = new AvoidObstaclesData(0.4f, 6f, true, 9f, 10f),
             StayAtLeashData = new StayAtLeashData(0.4f, 6f, 30),
             LocomotionData = new LocomotionData(10f, 0.5f, 3, 0.6f),
-            Mass = 300,
-            CellLevel = LargeWorldEntity.CellLevel.Medium,
             AnimateByVelocityData = new AnimateByVelocityData(10),
             AttackLastTargetData = new AttackLastTargetData(0.8f, 12f, 0.6f, 10f, 10f),
             EyeFOV = -0.75f,
@@ -46,7 +44,6 @@ internal class GulperLeviathanBabyPrefab : CreatureAsset
                 new(EcoTargetType.Leviathan, 1, 35, 1),
                 new(EcoTargetType.SmallFish, 2, 30, 2)
             },
-            BioReactorCharge = 800,
             PickupableFishData = new PickupableFishData(TechType.GarryFish, "Gulper Leviathan", "ViewModel")
         };
         

@@ -21,13 +21,12 @@ public class GrandGliderPrefab : CreatureAsset
 
     protected override CreatureTemplate CreateTemplate()
     {
-        var template = new CreatureTemplate(() => Plugin.AssetBundle.LoadAsset<GameObject>("GrandGliderPrefab"), BehaviourType.MediumFish, EcoTargetType.MediumFish, 90f)
+        var template = new CreatureTemplate(
+            () => Plugin.AssetBundle.LoadAsset<GameObject>("GrandGliderPrefab"),
+            BehaviourType.MediumFish, EcoTargetType.MediumFish, 90f, LargeWorldEntity.CellLevel.Medium, 20, 830)
         {
             SwimRandomData = new SwimRandomData(0.2f, 2f, new Vector3(30, 5, 30)),
             AvoidObstaclesData = new AvoidObstaclesData(0.6f, 2f, false, 5f, 6f),
-            Mass = 20,
-            CellLevel = LargeWorldEntity.CellLevel.Medium,
-            BioReactorCharge = 830,
             SizeDistribution = new AnimationCurve(new Keyframe(0, 0.25f), new Keyframe(1, 1)),
             LocomotionData = new LocomotionData(10, 0.5f, 3, 0.3f),
             AnimateByVelocityData = new AnimateByVelocityData(8f),

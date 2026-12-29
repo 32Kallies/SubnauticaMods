@@ -25,15 +25,12 @@ internal class ClownPincherPrefab : CreatureAsset
     protected override CreatureTemplate CreateTemplate()
     {
         var template = new CreatureTemplate(_prefabModel,
-            BehaviourType.SmallFish, EcoTargetType.SmallFish, 30)
+            BehaviourType.SmallFish, EcoTargetType.SmallFish, 30, LargeWorldEntity.CellLevel.Near, 4, 300)
         {
             SwimRandomData = new SwimRandomData(0.1f, 2f, new Vector3(10, 5, 10), 1.5f),
             AvoidObstaclesData = new AvoidObstaclesData(0.7f, 2f, false, 5f, 6f),
             StayAtLeashData = new StayAtLeashData(0.2f, 2f, 15f),
             LocomotionData = new LocomotionData(10, 0.4f),
-            Mass = 4,
-            CellLevel = LargeWorldEntity.CellLevel.Near,
-            BioReactorCharge = 300f,
             AnimateByVelocityData = new AnimateByVelocityData(4),
             SizeDistribution = new AnimationCurve(new []{new Keyframe(0, 0.25f), new Keyframe(1, 1)}),
             SwimInSchoolData = new SwimInSchoolData(0.6f, 3f, 2f, 1f)

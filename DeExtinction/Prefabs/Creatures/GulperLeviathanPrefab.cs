@@ -26,15 +26,13 @@ internal class GulperLeviathanPrefab : CreatureAsset
 
     protected override CreatureTemplate CreateTemplate()
     {
-        var template = new CreatureTemplate(_prefabModel,
-            BehaviourType.Leviathan, EcoTargetType.Leviathan, 5000)
+        var template = new CreatureTemplate(_prefabModel, BehaviourType.Leviathan, EcoTargetType.Leviathan,
+            5000, LargeWorldEntity.CellLevel.Far, 2000)
         {
             SwimRandomData = new SwimRandomData(0.1f, 12f, new Vector3(40, 6, 40), 4f, 1f, true),
             AvoidTerrainData = new AvoidTerrainData(0.9f, 14f, 30f, 35f, 0.5f, 10),
             StayAtLeashData = new StayAtLeashData(0.4f, 12, 60),
             LocomotionData = new LocomotionData(12f, 0.4f, 3, 0.6f),
-            Mass = 2000,
-            CellLevel = LargeWorldEntity.CellLevel.Far,
             AnimateByVelocityData = new AnimateByVelocityData(24),
             AttackLastTargetData = new AttackLastTargetData(0.8f, 20f, 0.6f, 10f, 10f),
             AggressiveToPilotingVehicleData = new AggressiveToPilotingVehicleData(30f, 0.2f),
