@@ -224,7 +224,7 @@ internal static class CreaturePrefabManager
             null,
             null,
             LoadIcon("Filtorb_Cured"),
-            new EdibleData(11, 20, true),
+            new EdibleData(12, 19, true),
             new VFXFabricatingData("CraftModel", -0.3f, 1f, new Vector3(0, 0.14f, 0f), 10, new Vector3(270, 90, 0))
         );
         
