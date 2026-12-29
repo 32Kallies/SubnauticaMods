@@ -212,7 +212,7 @@ internal static class CreaturePrefabManager
             null,
             null,
             LoadIcon("Filtorb_Cured"),
-            new EdibleData(6, 20, true),
+            new EdibleData(7, 22, true),
             new VFXFabricatingData("CraftModel", -0.3f, 1f, new Vector3(0, 0.14f, 0f), 10, new Vector3(270, 90, 0))
         );
         
@@ -224,7 +224,7 @@ internal static class CreaturePrefabManager
             null,
             null,
             LoadIcon("Filtorb_Cured"),
-            new EdibleData(12, 15, true),
+            new EdibleData(11, 20, true),
             new VFXFabricatingData("CraftModel", -0.3f, 1f, new Vector3(0, 0.14f, 0f), 10, new Vector3(270, 90, 0))
         );
         
@@ -248,7 +248,7 @@ internal static class CreaturePrefabManager
             null,
             null,
             LoadIcon("JellySpinner_Cured"),
-            new EdibleData(9, 2, true),
+            new EdibleData(7, 8, true),
             new VFXFabricatingData("CraftModel", -0.2f, 0.3f, new Vector3(0, 0.06f, 0f), 1, new Vector3(0, 270, 180))
         );
         
