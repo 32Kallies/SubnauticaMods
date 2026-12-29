@@ -90,10 +90,10 @@ public class GulperBehaviour : MonoBehaviour
     {
         vehicle.GetComponent<Rigidbody>().isKinematic = true;
         #if BELOWZERO
-        if (_heldVehicle.collisionModel)
-            _heldVehicle.collisionModel.SetActive(false);
+        if (vehicle.collisionModel)
+            vehicle.collisionModel.SetActive(false);
         #elif SUBNAUTICA
-        if (_heldVehicle.collisionModel != null)
+        if (vehicle.collisionModel != null)
         {
             foreach (var collisionModel in vehicle.collisionModel)
             {
