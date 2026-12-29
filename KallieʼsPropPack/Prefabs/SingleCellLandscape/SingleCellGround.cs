@@ -14,7 +14,7 @@ public class SingleCellGround
 
     public SingleCellGround(string classId, LargeWorldEntity.CellLevel cellLevel, bool baseIsRock)
     {
-        Info = PrefabInfo.WithTechType(classId);
+        Info = new PrefabInfo(classId, $"KallieʼsPropPack/SCL/{classId}", TechType.None);
         CellLevel = cellLevel;
         BaseIsRock = baseIsRock;
     }

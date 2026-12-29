@@ -12,7 +12,7 @@ public class SingleCellRib
 
     public SingleCellRib(string classId, string originalClassId)
     {
-        Info = PrefabInfo.WithTechType(classId);
+        Info = new PrefabInfo(classId, $"KallieʼsPropPack/SCL/{classId}", TechType.None);
         OriginalClassId = originalClassId;
     }
 

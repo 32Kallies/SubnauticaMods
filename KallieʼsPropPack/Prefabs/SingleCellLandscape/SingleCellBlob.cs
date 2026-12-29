@@ -15,7 +15,7 @@ public class SingleCellBlob
 
     public SingleCellBlob(string classId, string prefabName)
     {
-        Info = PrefabInfo.WithTechType(classId);
+        Info = new PrefabInfo(classId, $"KallieʼsPropPack/SCL/{classId}", TechType.None);
         _prefabName = prefabName;
     }
 

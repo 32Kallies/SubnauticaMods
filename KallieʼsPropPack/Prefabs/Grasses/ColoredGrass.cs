@@ -15,7 +15,7 @@ public class ColoredGrass
     
     public ColoredGrass(string id, string cloneClassId)
     {
-        Info = PrefabInfo.WithTechType(id);
+        Info = new PrefabInfo(id, $"KallieʼsPropPack/Grasses/{id}", TechType.None);
         CloneClassId = cloneClassId;
     }
 

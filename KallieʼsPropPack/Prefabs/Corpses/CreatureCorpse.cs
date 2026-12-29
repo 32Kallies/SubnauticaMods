@@ -45,7 +45,11 @@ public class CreatureCorpse
         {
             var animator = prefab.GetComponent<Animator>();
             animator.SetBool("dead", true);
-            prefab.AddComponent<CreatureCorpseAnimation>().animator = animator;
+            var animation = prefab.AddComponent<SetAnimationOnEnable>();
+            animation.animator = animator;
+            animation.animationParameter = "dead";
+            animation.animationValue = true;
+            animation.animationSpeed = 35;
         }
         var lodGroup = prefab.GetComponentInChildren<LODGroup>();
         if (lodGroup == null)

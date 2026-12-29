@@ -95,7 +95,8 @@ public class Plugin : BaseUnityPlugin
             0.3f, 25, 0, 1f, 27f);
         BiomeHandler.RegisterBiome("lushcave", lushCaveBiomeSettings,
             new BiomeHandler.SkyReference("SkyMushroomForestCave"));
-        var lushCaveBiomePrefab = new CustomPrefab(PrefabInfo.WithTechType("LushCaveVolume"));
+        var lushCaveBiomePrefab = new CustomPrefab(
+            new PrefabInfo("LushCaveVolume", "KallieʼsPropPack/Atmospheres/LushCaveVolume", TechType.None));
         var lushCaveTemplate = new AtmosphereVolumeTemplate(lushCaveBiomePrefab.Info,
             AtmosphereVolumeTemplate.VolumeShape.Sphere, "lushcave", 25);
         BiomeHandler.AddBiomeAmbience("lushcave", AudioUtils.GetFmodAsset("LushCaveAmbience"),
@@ -274,7 +275,8 @@ public class Plugin : BaseUnityPlugin
             0.015f, 30, 2, 2f, 16f);
         BiomeHandler.RegisterBiome("singlecell", singleCellBiomeSettings,
             new BiomeHandler.SkyReference("SkyMountains"));
-        var sclBiomePrefab = new CustomPrefab(PrefabInfo.WithTechType("SCLVolume"));
+        var sclBiomePrefab = new CustomPrefab(
+            new PrefabInfo("SCLVolume", "KallieʼsPropPack/Atmospheres/SCLVolume", TechType.None));
         var sclBiomeTemplate = new AtmosphereVolumeTemplate(sclBiomePrefab.Info,
             AtmosphereVolumeTemplate.VolumeShape.Cube, "singlecell");
         BiomeHandler.AddBiomeAmbience("singlecell", AudioUtils.GetFmodAsset("SCL_Ambience"),
@@ -287,7 +289,8 @@ public class Plugin : BaseUnityPlugin
             0.005f, 30, 2, 2f, -15);
         BiomeHandler.RegisterBiome("frozensinglecell", frozenSingleCellBiomeSettings,
             new BiomeHandler.SkyReference("SkyMountains"));
-        var frozenSclBiomePrefab = new CustomPrefab(PrefabInfo.WithTechType("FrozenSCLVolume"));
+        var frozenSclBiomePrefab = new CustomPrefab(
+            new PrefabInfo("FrozenSCLVolume", "KallieʼsPropPack/Atmospheres/FrozenSCLVolume", TechType.None));
         var frozenSclBiomeTemplate = new AtmosphereVolumeTemplate(frozenSclBiomePrefab.Info,
             AtmosphereVolumeTemplate.VolumeShape.Cube, "frozensinglecell");
         BiomeHandler.AddBiomeAmbience("frozensinglecell", AudioUtils.GetFmodAsset("FrozenSCL_Ambience"),
@@ -428,5 +431,9 @@ public class Plugin : BaseUnityPlugin
         
         new LightPrefab("EarthenCoralPointLight", "KallieʼsPropPack/Lights",
             new Color(1, 0.655f, 0.655f), 4, 0.2f).Register();
+        
+        // Register latched floater
+        
+        LatchedFloater.Register();
     }
 }
